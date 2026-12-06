@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "writer": "check-sources",
-  "last_attempt_at": "2026-12-05T14:25:14.864Z",
-  "last_success_at": "2026-12-05T14:25:14.864Z",
-  "last_run_summary": "检查 18 个来源：成功 11，失败/拦截 7，内容变化待复核 2",
+  "last_attempt_at": "2026-12-06T14:27:50.511Z",
+  "last_success_at": "2026-12-06T14:27:50.511Z",
+  "last_run_summary": "检查 18 个来源：成功 12，失败/拦截 6，内容变化待复核 3",
   "sources": {
     "src-national-express": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
       "last_ok_at": null,
       "fetch_status": "blocked",
       "http_status": 200,
@@ -17,8 +17,8 @@
       "note": "疑似验证码/机器人拦截页，转人工核实"
     },
     "src-national-rail": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -35,7 +35,7 @@
       "note": ""
     },
     "src-tfl": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
       "last_ok_at": null,
       "fetch_status": "blocked",
       "http_status": 403,
@@ -46,18 +46,18 @@
       "note": "来源拒绝或限流，转人工核实"
     },
     "src-heathrow-express": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-04T05:59:32.504Z",
-      "fetch_status": "error",
-      "http_status": null,
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 304,
       "etag": "\"01fe9b307ddd1:0\"",
       "last_modified": "Wed, 25 Nov 2026 22:59:22 GMT",
       "hash": "e3b0c44298fc1c14",
       "excerpt": [],
-      "note": "fetch failed"
+      "note": ""
     },
     "src-gwr": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
       "last_ok_at": null,
       "fetch_status": "error",
       "http_status": 202,
@@ -68,7 +68,7 @@
       "note": "HTTP 202"
     },
     "src-lner": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
       "last_ok_at": null,
       "fetch_status": "blocked",
       "http_status": 403,
@@ -79,12 +79,12 @@
       "note": "来源拒绝或限流，转人工核实"
     },
     "src-kings-college": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
-      "etag": "\"1796429651-gzip\"",
-      "last_modified": "Sat, 05 Dec 2026 00:14:11 GMT",
+      "etag": "\"1796515972-gzip\"",
+      "last_modified": "Sun, 06 Dec 2026 00:12:52 GMT",
       "hash": "cb5492f219d5915e",
       "excerpt": [
         "Opening Times and Tickets"
@@ -92,14 +92,15 @@
       "note": ""
     },
     "src-york-minster": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
       "last_modified": null,
-      "hash": "6a065adffd4cd50e",
+      "hash": "aa4fc3791b247d8b",
       "excerpt": [
+        "We are closed all day for sightseeing",
         "Opening Times and Tickets",
         "York Minster is open 365 days a year, for worship, events and sightseeing. As we are a living church we may need to close from time to time to facilitate services through the year. Check our calendar for the most up-to-date information on our sightseeing opening times.",
         "Join one of our expertly led guided tours to explore the stories carved into the stone and stained glass. You can also access areas of the cathedral normally closed to the public by joining one of our exclusive Hidden Minster tours: the Chapter House Roof and Mason’s Loft Tour, …"
@@ -107,26 +108,26 @@
       "note": ""
     },
     "src-durham-cathedral": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
       "last_modified": null,
-      "hash": "a9d58a865b6b3ba5",
+      "hash": "19dfad16b886ff7c",
       "excerpt": [
         "December 2026",
-        "Events on Saturday 5th December 2026",
+        "Events on Sunday 6th December 2026",
         "Visiting times",
         "Visiting times closure notice",
-        "Saturday 5 December 2026 • All day",
-        "Due to performances of The Snowman, the cathedral is closed for general visiting. The Museum, Shop and Undercroft Restaurant are open as usual, with entry via The College. Please note there is a road closure from the Market Place all day."
+        "Sunday 6 December 2026 • All day",
+        "Due to the Carols for All and St Nicholas' Procession service, the cathedral is only open for general visiting between 12.30pm and 2.30pm. Please note there is a road closure from the Market Place all day."
       ],
       "note": ""
     },
     "src-beamish": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": "\"6b016cd9-f7fab\"",
@@ -143,8 +144,8 @@
       "note": ""
     },
     "src-edinburgh-castle": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -160,8 +161,8 @@
       "note": ""
     },
     "src-bodleian": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 304,
       "etag": "\"1796294214-0\"",
@@ -173,8 +174,8 @@
       "note": ""
     },
     "src-national-gallery": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -188,22 +189,23 @@
       "note": ""
     },
     "src-visit-york": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
       "last_modified": null,
-      "hash": "026daa609de53178",
+      "hash": "19af3d23edc4d0ca",
       "excerpt": [
         "Explore the York Christmas Market 🎄",
         "York Christmas Market 2026",
-        "📅 12 November – 21 December 2026🕥 10.30am – 7pm, Wednesday–Monday🎄 Closed Tuesdays for a weekly rest day📍 Parliament St…"
+        "📅 12 November – 21 December 2026🕥 10.30am – 7pm, Wednesday–Monday🎄 Closed Tuesdays for a weekly rest day📍 Parliament St…",
+        "Our NEW Tinsel Tipple is a festive train experience on 28 November, 12, 22 and 23 December 2026 departing at either 5.0…"
       ],
       "note": ""
     },
     "src-edinburgh-christmas": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
       "last_ok_at": null,
       "fetch_status": "error",
       "http_status": null,
@@ -214,8 +216,8 @@
       "note": "fetch failed"
     },
     "src-magdalen": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -225,8 +227,8 @@
       "note": ""
     },
     "src-wallace": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
-      "last_ok_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
+      "last_ok_at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -239,7 +241,7 @@
       "note": ""
     },
     "src-christ-church": {
-      "last_attempt_at": "2026-12-05T14:25:14.864Z",
+      "last_attempt_at": "2026-12-06T14:27:50.511Z",
       "last_ok_at": null,
       "fetch_status": "error",
       "http_status": 404,
@@ -271,37 +273,6 @@
       ]
     },
     {
-      "id": "pr-src-york-minster-2026-11-21",
-      "source_id": "src-york-minster",
-      "claim_ids": [
-        "cl-minster-open-1216"
-      ],
-      "detected_at": "2026-11-21T13:30:11.170Z",
-      "old_hash": "aa4fc3791b247d8b",
-      "new_hash": "6a065adffd4cd50e",
-      "excerpt": [
-        "Opening Times and Tickets",
-        "York Minster is open 365 days a year, for worship, events and sightseeing. As we are a living church we may need to close from time to time to facilitate services through the year. Check our calendar for the most up-to-date information on our sightseeing opening times.",
-        "Join one of our expertly led guided tours to explore the stories carved into the stone and stained glass. You can also access areas of the cathedral normally closed to the public by joining one of our exclusive Hidden Minster tours: the Chapter House Roof and Mason’s Loft Tour, …"
-      ]
-    },
-    {
-      "id": "pr-src-visit-york-2026-11-27",
-      "source_id": "src-visit-york",
-      "claim_ids": [
-        "cl-york-market-1216",
-        "cl-cand-1215-market-tue"
-      ],
-      "detected_at": "2026-11-27T15:09:29.239Z",
-      "old_hash": "94cb187a485646b3",
-      "new_hash": "026daa609de53178",
-      "excerpt": [
-        "Explore the York Christmas Market 🎄",
-        "York Christmas Market 2026",
-        "📅 12 November – 21 December 2026🕥 10.30am – 7pm, Wednesday–Monday🎄 Closed Tuesdays for a weekly rest day📍 Parliament St…"
-      ]
-    },
-    {
       "id": "pr-src-wallace-2026-12-03",
       "source_id": "src-wallace",
       "claim_ids": [
@@ -314,24 +285,6 @@
       "excerpt": [
         "Entry to the permanent collection is free. We close on 24, 25 and 26 December each year.",
         "Parts of the museum may close at short notice. East Galleries I & II will be closed 8-11 February 2027."
-      ]
-    },
-    {
-      "id": "pr-src-durham-cathedral-2026-12-05",
-      "source_id": "src-durham-cathedral",
-      "claim_ids": [
-        "cl-durham-cathedral-1217"
-      ],
-      "detected_at": "2026-12-05T14:25:14.864Z",
-      "old_hash": "0de8c6f6ab4dfe23",
-      "new_hash": "a9d58a865b6b3ba5",
-      "excerpt": [
-        "December 2026",
-        "Events on Saturday 5th December 2026",
-        "Visiting times",
-        "Visiting times closure notice",
-        "Saturday 5 December 2026 • All day",
-        "Due to performances of The Snowman, the cathedral is closed for general visiting. The Museum, Shop and Undercroft Restaurant are open as usual, with entry via The College. Please note there is a road closure from the Market Place all day."
       ]
     },
     {
@@ -350,6 +303,57 @@
         "Opening Times",
         "Sat 21 Nov – Thu 24 Dec 2026: Open daily, 10am-4pm Fri 25th Dec 2026: Closed Sat 26th Dec 2026: Closed Sun 27th – Thu 31st Dec 2026: Open daily, 10am-4pm",
         "2027 Fri 1st Jan 2027: Closed Sat 2nd – Sun 3rd Jan 2027: Open weekend only, 10am-4pm Mon 4th – Fri 22nd Jan 2027: Closed Sat 23rd – Sun 24th Jan 2027: Open weekend only, 10am-4pm Mon 25th – Fri 29th Jan 2027: Closed Sat 30th – Sun 31st Jan 2027: Open weekend only, 10am-4pm"
+      ]
+    },
+    {
+      "id": "pr-src-york-minster-2026-12-06",
+      "source_id": "src-york-minster",
+      "claim_ids": [
+        "cl-minster-open-1216"
+      ],
+      "detected_at": "2026-12-06T14:27:50.511Z",
+      "old_hash": "6a065adffd4cd50e",
+      "new_hash": "aa4fc3791b247d8b",
+      "excerpt": [
+        "We are closed all day for sightseeing",
+        "Opening Times and Tickets",
+        "York Minster is open 365 days a year, for worship, events and sightseeing. As we are a living church we may need to close from time to time to facilitate services through the year. Check our calendar for the most up-to-date information on our sightseeing opening times.",
+        "Join one of our expertly led guided tours to explore the stories carved into the stone and stained glass. You can also access areas of the cathedral normally closed to the public by joining one of our exclusive Hidden Minster tours: the Chapter House Roof and Mason’s Loft Tour, …"
+      ]
+    },
+    {
+      "id": "pr-src-durham-cathedral-2026-12-06",
+      "source_id": "src-durham-cathedral",
+      "claim_ids": [
+        "cl-durham-cathedral-1217"
+      ],
+      "detected_at": "2026-12-06T14:27:50.511Z",
+      "old_hash": "a9d58a865b6b3ba5",
+      "new_hash": "19dfad16b886ff7c",
+      "excerpt": [
+        "December 2026",
+        "Events on Sunday 6th December 2026",
+        "Visiting times",
+        "Visiting times closure notice",
+        "Sunday 6 December 2026 • All day",
+        "Due to the Carols for All and St Nicholas' Procession service, the cathedral is only open for general visiting between 12.30pm and 2.30pm. Please note there is a road closure from the Market Place all day."
+      ]
+    },
+    {
+      "id": "pr-src-visit-york-2026-12-06",
+      "source_id": "src-visit-york",
+      "claim_ids": [
+        "cl-york-market-1216",
+        "cl-cand-1215-market-tue"
+      ],
+      "detected_at": "2026-12-06T14:27:50.511Z",
+      "old_hash": "026daa609de53178",
+      "new_hash": "19af3d23edc4d0ca",
+      "excerpt": [
+        "Explore the York Christmas Market 🎄",
+        "York Christmas Market 2026",
+        "📅 12 November – 21 December 2026🕥 10.30am – 7pm, Wednesday–Monday🎄 Closed Tuesdays for a weekly rest day📍 Parliament St…",
+        "Our NEW Tinsel Tipple is a festive train experience on 28 November, 12, 22 and 23 December 2026 departing at either 5.0…"
       ]
     }
   ],
@@ -3882,6 +3886,174 @@
       "id": "ce-20261205142514-18",
       "source_id": "src-christ-church",
       "at": "2026-12-05T14:25:14.864Z",
+      "fetch_status": "error",
+      "http_status": 404,
+      "changed": false,
+      "hash": null,
+      "note": "HTTP 404"
+    },
+    {
+      "id": "ce-20261206142750-1",
+      "source_id": "src-national-express",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "blocked",
+      "http_status": 200,
+      "changed": false,
+      "hash": null,
+      "note": "疑似验证码/机器人拦截页，转人工核实"
+    },
+    {
+      "id": "ce-20261206142750-2",
+      "source_id": "src-national-rail",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "80cf981ab9a0d2b1"
+    },
+    {
+      "id": "ce-20261206142750-3",
+      "source_id": "src-tfl",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "blocked",
+      "http_status": 403,
+      "changed": false,
+      "hash": null,
+      "note": "来源拒绝或限流，转人工核实"
+    },
+    {
+      "id": "ce-20261206142750-4",
+      "source_id": "src-heathrow-express",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 304,
+      "changed": false,
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "ce-20261206142750-5",
+      "source_id": "src-gwr",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "error",
+      "http_status": 202,
+      "changed": false,
+      "hash": null,
+      "note": "HTTP 202"
+    },
+    {
+      "id": "ce-20261206142750-6",
+      "source_id": "src-lner",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "blocked",
+      "http_status": 403,
+      "changed": false,
+      "hash": null,
+      "note": "来源拒绝或限流，转人工核实"
+    },
+    {
+      "id": "ce-20261206142750-7",
+      "source_id": "src-kings-college",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "cb5492f219d5915e"
+    },
+    {
+      "id": "ce-20261206142750-8",
+      "source_id": "src-york-minster",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": true,
+      "hash": "aa4fc3791b247d8b"
+    },
+    {
+      "id": "ce-20261206142750-9",
+      "source_id": "src-durham-cathedral",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": true,
+      "hash": "19dfad16b886ff7c"
+    },
+    {
+      "id": "ce-20261206142750-10",
+      "source_id": "src-beamish",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "c6bfc1f4332f08ae"
+    },
+    {
+      "id": "ce-20261206142750-11",
+      "source_id": "src-edinburgh-castle",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "e37be2487e772ff7"
+    },
+    {
+      "id": "ce-20261206142750-12",
+      "source_id": "src-bodleian",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 304,
+      "changed": false,
+      "hash": "53a6ff8105862f1d"
+    },
+    {
+      "id": "ce-20261206142750-13",
+      "source_id": "src-national-gallery",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "28337c066f69426e"
+    },
+    {
+      "id": "ce-20261206142750-14",
+      "source_id": "src-visit-york",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": true,
+      "hash": "19af3d23edc4d0ca"
+    },
+    {
+      "id": "ce-20261206142750-15",
+      "source_id": "src-edinburgh-christmas",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "error",
+      "http_status": null,
+      "changed": false,
+      "hash": null,
+      "note": "fetch failed"
+    },
+    {
+      "id": "ce-20261206142750-16",
+      "source_id": "src-magdalen",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "ce-20261206142750-17",
+      "source_id": "src-wallace",
+      "at": "2026-12-06T14:27:50.511Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "b9d8ed2bfcd74217"
+    },
+    {
+      "id": "ce-20261206142750-18",
+      "source_id": "src-christ-church",
+      "at": "2026-12-06T14:27:50.511Z",
       "fetch_status": "error",
       "http_status": 404,
       "changed": false,
