@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "writer": "check-sources",
-  "last_attempt_at": "2026-12-11T22:00:03.947Z",
-  "last_success_at": "2026-12-11T22:00:03.947Z",
-  "last_run_summary": "检查 18 个来源：成功 11，失败/拦截 7，内容变化待复核 1",
+  "last_attempt_at": "2026-12-12T20:46:23.995Z",
+  "last_success_at": "2026-12-12T20:46:23.995Z",
+  "last_run_summary": "检查 18 个来源：成功 12，失败/拦截 6，内容变化待复核 1",
   "sources": {
     "src-national-express": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
       "last_ok_at": null,
       "fetch_status": "blocked",
       "http_status": 200,
@@ -17,8 +17,8 @@
       "note": "疑似验证码/机器人拦截页，转人工核实"
     },
     "src-national-rail": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -35,7 +35,7 @@
       "note": ""
     },
     "src-tfl": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
       "last_ok_at": null,
       "fetch_status": "blocked",
       "http_status": 403,
@@ -46,18 +46,18 @@
       "note": "来源拒绝或限流，转人工核实"
     },
     "src-heathrow-express": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-10T20:56:27.376Z",
-      "fetch_status": "error",
-      "http_status": null,
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 304,
       "etag": "\"0176b2c1d87dd1:0\"",
       "last_modified": "Tue, 08 Dec 2026 14:05:26 GMT",
       "hash": "e3b0c44298fc1c14",
       "excerpt": [],
-      "note": "fetch failed"
+      "note": ""
     },
     "src-gwr": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
       "last_ok_at": null,
       "fetch_status": "error",
       "http_status": 202,
@@ -68,7 +68,7 @@
       "note": "HTTP 202"
     },
     "src-lner": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
       "last_ok_at": null,
       "fetch_status": "blocked",
       "http_status": 403,
@@ -79,12 +79,12 @@
       "note": "来源拒绝或限流，转人工核实"
     },
     "src-kings-college": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
-      "etag": "\"1796947934-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 00:12:14 GMT",
+      "etag": "\"1797069004-gzip\"",
+      "last_modified": "Sat, 12 Dec 2026 09:50:04 GMT",
       "hash": "cb5492f219d5915e",
       "excerpt": [
         "Opening Times and Tickets"
@@ -92,8 +92,8 @@
       "note": ""
     },
     "src-york-minster": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -107,26 +107,26 @@
       "note": ""
     },
     "src-durham-cathedral": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
       "last_modified": null,
-      "hash": "42ad388667a656f4",
+      "hash": "d91fd6365d598fd3",
       "excerpt": [
         "December 2026",
-        "Events on Friday 11th December 2026",
+        "Events on Saturday 12th December 2026",
         "Visiting times",
         "There is no admission charge to visit Durham Cathedral. We ask all our visitors to donate £5, if they are able, to support the cathedral's future.",
-        "Services on Friday 11th December 2026",
+        "Services on Saturday 12th December 2026",
         "Durham Cathedral is inviting visitors to discover a festive display of decorated Christmas trees, as its first-ever Christmas Tree Festival opens."
       ],
       "note": ""
     },
     "src-beamish": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": "\"6b016cd9-f7fab\"",
@@ -143,8 +143,8 @@
       "note": ""
     },
     "src-edinburgh-castle": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -160,8 +160,8 @@
       "note": ""
     },
     "src-bodleian": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 304,
       "etag": "\"1796737252-0\"",
@@ -175,8 +175,8 @@
       "note": ""
     },
     "src-national-gallery": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -190,8 +190,8 @@
       "note": ""
     },
     "src-visit-york": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -205,7 +205,7 @@
       "note": ""
     },
     "src-edinburgh-christmas": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
       "last_ok_at": null,
       "fetch_status": "error",
       "http_status": null,
@@ -216,8 +216,8 @@
       "note": "fetch failed"
     },
     "src-magdalen": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -227,8 +227,8 @@
       "note": ""
     },
     "src-wallace": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
-      "last_ok_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
+      "last_ok_at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "ok",
       "http_status": 200,
       "etag": null,
@@ -241,7 +241,7 @@
       "note": ""
     },
     "src-christ-church": {
-      "last_attempt_at": "2026-12-11T22:00:03.947Z",
+      "last_attempt_at": "2026-12-12T20:46:23.995Z",
       "last_ok_at": null,
       "fetch_status": "error",
       "http_status": 404,
@@ -352,195 +352,26 @@
       ]
     },
     {
-      "id": "pr-src-durham-cathedral-2026-12-11",
+      "id": "pr-src-durham-cathedral-2026-12-12",
       "source_id": "src-durham-cathedral",
       "claim_ids": [
         "cl-durham-cathedral-1217"
       ],
-      "detected_at": "2026-12-11T22:00:03.947Z",
-      "old_hash": "61233b0d5d9bda1a",
-      "new_hash": "42ad388667a656f4",
+      "detected_at": "2026-12-12T20:46:23.995Z",
+      "old_hash": "42ad388667a656f4",
+      "new_hash": "d91fd6365d598fd3",
       "excerpt": [
         "December 2026",
-        "Events on Friday 11th December 2026",
+        "Events on Saturday 12th December 2026",
         "Visiting times",
         "There is no admission charge to visit Durham Cathedral. We ask all our visitors to donate £5, if they are able, to support the cathedral's future.",
-        "Services on Friday 11th December 2026",
+        "Services on Saturday 12th December 2026",
         "Durham Cathedral is inviting visitors to discover a festive display of decorated Christmas trees, as its first-ever Christmas Tree Festival opens."
       ]
     }
   ],
   "rule_results": [],
   "events": [
-    {
-      "id": "ce-20261118140416-15",
-      "source_id": "src-edinburgh-christmas",
-      "at": "2026-11-18T14:04:16.103Z",
-      "fetch_status": "error",
-      "http_status": null,
-      "changed": false,
-      "hash": null,
-      "note": "fetch failed"
-    },
-    {
-      "id": "ce-20261118140416-16",
-      "source_id": "src-magdalen",
-      "at": "2026-11-18T14:04:16.103Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "ce-20261118140416-17",
-      "source_id": "src-wallace",
-      "at": "2026-11-18T14:04:16.103Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "f3f218c17d3cc97d"
-    },
-    {
-      "id": "ce-20261118140416-18",
-      "source_id": "src-christ-church",
-      "at": "2026-11-18T14:04:16.103Z",
-      "fetch_status": "error",
-      "http_status": 404,
-      "changed": false,
-      "hash": null,
-      "note": "HTTP 404"
-    },
-    {
-      "id": "ce-20261119142817-1",
-      "source_id": "src-national-express",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "blocked",
-      "http_status": 200,
-      "changed": false,
-      "hash": null,
-      "note": "疑似验证码/机器人拦截页，转人工核实"
-    },
-    {
-      "id": "ce-20261119142817-2",
-      "source_id": "src-national-rail",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "80cf981ab9a0d2b1"
-    },
-    {
-      "id": "ce-20261119142817-3",
-      "source_id": "src-tfl",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "blocked",
-      "http_status": 403,
-      "changed": false,
-      "hash": null,
-      "note": "来源拒绝或限流，转人工核实"
-    },
-    {
-      "id": "ce-20261119142817-4",
-      "source_id": "src-heathrow-express",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 304,
-      "changed": false,
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "ce-20261119142817-5",
-      "source_id": "src-gwr",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "error",
-      "http_status": 202,
-      "changed": false,
-      "hash": null,
-      "note": "HTTP 202"
-    },
-    {
-      "id": "ce-20261119142817-6",
-      "source_id": "src-lner",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "blocked",
-      "http_status": 403,
-      "changed": false,
-      "hash": null,
-      "note": "来源拒绝或限流，转人工核实"
-    },
-    {
-      "id": "ce-20261119142817-7",
-      "source_id": "src-kings-college",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "cb5492f219d5915e"
-    },
-    {
-      "id": "ce-20261119142817-8",
-      "source_id": "src-york-minster",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "aa4fc3791b247d8b"
-    },
-    {
-      "id": "ce-20261119142817-9",
-      "source_id": "src-durham-cathedral",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "7a7430708f380e43"
-    },
-    {
-      "id": "ce-20261119142817-10",
-      "source_id": "src-beamish",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "41bb1c8c34fcd87d"
-    },
-    {
-      "id": "ce-20261119142817-11",
-      "source_id": "src-edinburgh-castle",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "e37be2487e772ff7"
-    },
-    {
-      "id": "ce-20261119142817-12",
-      "source_id": "src-bodleian",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 304,
-      "changed": false,
-      "hash": "53a6ff8105862f1d"
-    },
-    {
-      "id": "ce-20261119142817-13",
-      "source_id": "src-national-gallery",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "ok",
-      "http_status": 200,
-      "changed": false,
-      "hash": "28337c066f69426e"
-    },
-    {
-      "id": "ce-20261119142817-14",
-      "source_id": "src-visit-york",
-      "at": "2026-11-19T14:28:17.526Z",
-      "fetch_status": "blocked",
-      "http_status": 403,
-      "changed": false,
-      "hash": "026daa609de53178",
-      "note": "来源拒绝或限流，转人工核实"
-    },
     {
       "id": "ce-20261119142817-15",
       "source_id": "src-edinburgh-christmas",
@@ -4105,6 +3936,174 @@
       "id": "ce-20261211220003-18",
       "source_id": "src-christ-church",
       "at": "2026-12-11T22:00:03.947Z",
+      "fetch_status": "error",
+      "http_status": 404,
+      "changed": false,
+      "hash": null,
+      "note": "HTTP 404"
+    },
+    {
+      "id": "ce-20261212204623-1",
+      "source_id": "src-national-express",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "blocked",
+      "http_status": 200,
+      "changed": false,
+      "hash": null,
+      "note": "疑似验证码/机器人拦截页，转人工核实"
+    },
+    {
+      "id": "ce-20261212204623-2",
+      "source_id": "src-national-rail",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "80cf981ab9a0d2b1"
+    },
+    {
+      "id": "ce-20261212204623-3",
+      "source_id": "src-tfl",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "blocked",
+      "http_status": 403,
+      "changed": false,
+      "hash": null,
+      "note": "来源拒绝或限流，转人工核实"
+    },
+    {
+      "id": "ce-20261212204623-4",
+      "source_id": "src-heathrow-express",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 304,
+      "changed": false,
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "ce-20261212204623-5",
+      "source_id": "src-gwr",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "error",
+      "http_status": 202,
+      "changed": false,
+      "hash": null,
+      "note": "HTTP 202"
+    },
+    {
+      "id": "ce-20261212204623-6",
+      "source_id": "src-lner",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "blocked",
+      "http_status": 403,
+      "changed": false,
+      "hash": null,
+      "note": "来源拒绝或限流，转人工核实"
+    },
+    {
+      "id": "ce-20261212204623-7",
+      "source_id": "src-kings-college",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "cb5492f219d5915e"
+    },
+    {
+      "id": "ce-20261212204623-8",
+      "source_id": "src-york-minster",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "6a065adffd4cd50e"
+    },
+    {
+      "id": "ce-20261212204623-9",
+      "source_id": "src-durham-cathedral",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": true,
+      "hash": "d91fd6365d598fd3"
+    },
+    {
+      "id": "ce-20261212204623-10",
+      "source_id": "src-beamish",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "51ca9f92b4d1391d"
+    },
+    {
+      "id": "ce-20261212204623-11",
+      "source_id": "src-edinburgh-castle",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "e37be2487e772ff7"
+    },
+    {
+      "id": "ce-20261212204623-12",
+      "source_id": "src-bodleian",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 304,
+      "changed": false,
+      "hash": "00aa03e5f7004f81"
+    },
+    {
+      "id": "ce-20261212204623-13",
+      "source_id": "src-national-gallery",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "28337c066f69426e"
+    },
+    {
+      "id": "ce-20261212204623-14",
+      "source_id": "src-visit-york",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "026daa609de53178"
+    },
+    {
+      "id": "ce-20261212204623-15",
+      "source_id": "src-edinburgh-christmas",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "error",
+      "http_status": null,
+      "changed": false,
+      "hash": null,
+      "note": "fetch failed"
+    },
+    {
+      "id": "ce-20261212204623-16",
+      "source_id": "src-magdalen",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "ce-20261212204623-17",
+      "source_id": "src-wallace",
+      "at": "2026-12-12T20:46:23.995Z",
+      "fetch_status": "ok",
+      "http_status": 200,
+      "changed": false,
+      "hash": "b9d8ed2bfcd74217"
+    },
+    {
+      "id": "ce-20261212204623-18",
+      "source_id": "src-christ-church",
+      "at": "2026-12-12T20:46:23.995Z",
       "fetch_status": "error",
       "http_status": 404,
       "changed": false,
